@@ -1,0 +1,47 @@
+[project]
+name = "turto-backend"
+version = "0.1.0"
+description = "Turto application for HCMUT Student"
+authors = [
+    {name = "bentovnace", email = "bentovnace@gmail.com"}
+]
+license = {text = "MIT License"}
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.104.0",
+    "uvicorn[standard]>=0.24.0",
+    "pydantic-settings>=2.0.0",
+    "pymongo (>=4.15.1,<5.0.0)",
+    "python-dotenv (>=1.1.1,<2.0.0)",
+    "bcrypt (>=5.0.0,<6.0.0)",
+    "pyjwt (>=2.10.1,<3.0.0)",
+    "google-auth (>=2.40.3,<3.0.0)",
+    "google-auth-oauthlib (>=1.2.2,<2.0.0)",
+    "google-auth-httplib2 (>=0.2.0,<0.3.0)",
+    "httpx (>=0.28.1,<0.29.0)",
+    "aiosmtplib (>=4.0.2,<5.0.0)",
+    "jinja2 (>=3.1.6,<4.0.0)",
+    "pydantic[email] (>=2.12.3,<3.0.0)"
+]
+
+# Cấu hình cho Poetry
+[tool.poetry]
+name = "turto-backend"
+version = "0.1.0"
+description = "Turto application for HCMUT Student"
+authors = ["bentovnace <bentovnace@gmail.com>"]
+readme = "README.md"
+packages = [{include = "turto", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.104.0"
+uvicorn = {extras = ["standard"], version = "^0.24.0"}
+pydantic-settings = "^2.0.0"
+pymongo = "^4.15.1"
+python-dotenv = "^1.1.1"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

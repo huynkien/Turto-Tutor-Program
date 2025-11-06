@@ -1,0 +1,9 @@
+/* Minimal App styles - main styles come from Design folder CSS */
+#root {
+  min-height: 100vh;
+}
+
+/* Ensure no conflicts with Design folder styles */
+* {
+  box-sizing: border-box;
+}
